@@ -1,0 +1,4 @@
+option "title" "Personal Ledger"
+option "operating_currency" "CNY"
+
+include "agent_inc/main.beancount"
