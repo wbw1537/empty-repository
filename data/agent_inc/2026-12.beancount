@@ -3,3 +3,9 @@
 2026-12-29 open Assets:Bank:HSBC:Savings
 
 2026-12-29 open Liabilities:CreditCard:StandardChartered
+
+2026-12-29 open Expenses:Transport:Taxi CNY
+
+2026-12-29 * "打车"
+  Expenses:Transport:Taxi    20 CNY
+  Assets:Bank:HSBC:Savings  -20 CNY
