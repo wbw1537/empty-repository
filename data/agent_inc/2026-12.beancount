@@ -1,17 +1,23 @@
 ; Agent-generated transactions — 2026-12
 
-2026-12-29 open Assets:Bank:HSBC:Savings
+2026-12-28 open Assets:Bank:HSBC:Savings
 
 2026-12-29 open Liabilities:CreditCard:StandardChartered
 
 2026-12-29 open Expenses:Transport:Taxi CNY
 
 2026-12-29 * "打车"
-  Expenses:Transport:Taxi    20 CNY
-  Assets:Bank:HSBC:Savings  -20 CNY
+  Expenses:Transport:Taxi                  20 CNY
+  Assets:Bank:HSBC:Savings                -20 CNY
 
 2026-12-30 open Expenses:Food:WorkMeals CNY
 
 2026-12-30 * "工作餐"
-  Expenses:Food:WorkMeals    65 CNY
-  Assets:Bank:HSBC:Savings  -65 CNY
+  Expenses:Food:WorkMeals                  65 CNY
+  Assets:Bank:HSBC:Savings                -65 CNY
+
+2026-12-28 open Assets:Fixed:HomeAppliances:Humidifier CNY
+
+2026-12-28 * "加湿器"
+  Assets:Fixed:HomeAppliances:Humidifier   66 CNY
+  Assets:Bank:HSBC:Savings                -66 CNY
